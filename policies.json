@@ -1,0 +1,237 @@
+{
+  "policies": {
+    "AIControls": {
+      "Default": {
+        "Value": "blocked",
+        "Locked": true
+      }
+    },
+    "DisableAccounts": true,
+    "BrowserDataBackup": false,
+    "DisableProfileImport": true,
+    "BlockAboutProfiles": true,
+    "DisableTelemetry": true,
+    "DisableFirefoxStudies": true,
+    "DisableFeedbackCommands": true,
+    "SearchBar": "separate",
+    "SearchSuggestEnabled": false,
+    "SearchEngines": {
+      "Default": "Google",
+      "DefaultPrivate": "Google",
+      "PreventInstalls": true,
+      "Remove": [
+        "Bing",
+        "DuckDuckGo",
+        "Ecosia",
+        "Perplexity",
+        "Qwant",
+        "Wikipedia (en)",
+        "Wikipedia (it)",
+        "Wikipedia",
+        "Amazon.com",
+        "Amazon.it",
+        "Amazon.co.uk",
+        "Amazon.de",
+        "Amazon.fr",
+        "Amazon.es",
+        "Amazon",
+        "eBay",
+        "Yahoo",
+        "Brave Search",
+        "Startpage"
+      ]
+    },
+    "FirefoxSuggest": {
+      "WebSuggestions": false,
+      "SponsoredSuggestions": false,
+      "OnlineEnabled": false
+    },
+    "VisualSearchEnabled": false,
+    "NewTabPage": false,
+    "Homepage": {
+      "URL": "about:blank",
+      "Locked": false,
+      "StartPage": "none",
+      "NewTabOnRestore": false
+    },
+    "ShowHomeButton": false,
+    "FirefoxHome": {
+      "Search": false,
+      "Weather": false,
+      "TopSites": false,
+      "SponsoredTopSites": false,
+      "Highlights": false,
+      "Stories": false,
+      "SponsoredStories": false
+    },
+    "DisableFormHistory": true,
+    "AutofillAddressEnabled": false,
+    "AutofillCreditCardEnabled": false,
+    "PasswordManagerEnabled": false,
+    "OfferToSaveLogins": false,
+    "EnableTrackingProtection": {
+      "Category": "standard",
+      "BaselineExceptions": true,
+      "ConvenienceExceptions": true
+    },
+    "Permissions": {
+      "Camera": {
+        "BlockNewRequests": false
+      },
+      "Microphone": {
+        "BlockNewRequests": false
+      },
+      "Location": {
+        "BlockNewRequests": true
+      },
+      "Notifications": {
+        "BlockNewRequests": true
+      },
+      "VirtualReality": {
+        "BlockNewRequests": true
+      },
+      "ScreenShare": {
+        "BlockNewRequests": true
+      },
+      "Autoplay": {
+        "Default": "block-audio-video"
+      }
+    },
+    "PictureInPicture": {
+      "Enabled": false
+    },
+    "PopupBlocking": {
+      "Default": true
+    },
+    "DefaultSerialGuardSetting": 2,
+    "LocalNetworkAccess": {
+      "Enabled": true,
+      "BlockTrackers": true,
+      "EnablePrompting": true
+    },
+    "Preferences": {
+      "privacy.globalprivacycontrol.enabled": {
+        "Value": true
+      },
+      "privacy.userContext.enabled": {
+        "Value": false
+      },
+      "privacy.userContext.ui.enabled": {
+        "Value": false
+      },
+      "signon.autofillForms": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "signon.generation.enabled": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "signon.firefoxRelay.feature": {
+        "Value": "disabled"
+      },
+      "keyword.enabled": {
+        "Value": false
+      },
+      "browser.urlbar.showSearchTerms.enabled": {
+        "Value": false
+      },
+      "browser.urlbar.autoFill": {
+        "Value": false
+      },
+      "browser.urlbar.maxRichResults": {
+        "Value": 0
+      },
+      "browser.urlbar.suggest.history": {
+        "Value": false
+      },
+      "browser.urlbar.suggest.bookmark": {
+        "Value": false
+      },
+      "browser.urlbar.suggest.openpage": {
+        "Value": false
+      },
+      "browser.urlbar.suggest.topsites": {
+        "Value": false
+      },
+      "browser.urlbar.suggest.engines": {
+        "Value": false
+      },
+      "browser.urlbar.scotchBonnet.enableOverride": {
+        "Value": false
+      },
+      "browser.urlbar.shortcuts.bookmarks": {
+        "Value": false
+      },
+      "browser.urlbar.shortcuts.tabs": {
+        "Value": false
+      },
+      "browser.urlbar.shortcuts.history": {
+        "Value": false
+      },
+      "browser.urlbar.shortcuts.actions": {
+        "Value": false
+      },
+      "browser.urlbar.quickactions.enabled": {
+        "Value": false
+      },
+      "browser.urlbar.suggest.quickactions": {
+        "Value": false
+      },
+      "browser.urlbar.secondaryActions.featureGate": {
+        "Value": false
+      },
+      "browser.urlbar.suggest.recentsearches": {
+        "Value": false
+      },
+      "browser.urlbar.recentsearches.featureGate": {
+        "Value": false
+      },
+      "browser.urlbar.suggest.trending": {
+        "Value": false
+      },
+      "browser.urlbar.trending.featureGate": {
+        "Value": false
+      },
+      "browser.tabs.hoverPreview.enabled": {
+        "Value": false
+      },
+      "browser.tabs.hoverPreview.showThumbnails": {
+        "Value": false
+      },
+      "browser.tabs.groups.enabled": {
+        "Value": false
+      },
+      "browser.tabs.groups.smart.enabled": {
+        "Value": false
+      },
+      "browser.tabs.dragDrop.createGroup.enabled": {
+        "Value": false
+      },
+      "media.videocontrols.picture-in-picture.enable-when-switching-tabs.enabled": {
+        "Value": false
+      },
+      "geo.enabled": {
+        "Value": false
+      },
+      "geo.prompt.open_system_prefs": {
+        "Value": false
+      },
+      "geo.provider.network.url": {
+        "Value": ""
+      },
+      "geo.wifi.scan": {
+        "Value": false
+      },
+      "browser.region.network.url": {
+        "Value": ""
+      },
+      "browser.newtabpage.activity-stream.hideLogo": {
+        "Value": true
+      },
+      "browser.newtabpage.activity-stream.showSponsoredCheckboxes": {
+        "Value": false
+      }
+    }
+  }
+}
